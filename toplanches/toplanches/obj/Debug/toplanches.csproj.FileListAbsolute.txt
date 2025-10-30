@@ -9,3 +9,14 @@ C:\Users\Senai.CATEAS21104172\Downloads\programa\toplanches\toplanches\obj\Debug
 C:\Users\Senai.CATEAS21104172\Downloads\programa\toplanches\toplanches\obj\Debug\toplanches.csproj.CoreCompileInputs.cache
 C:\Users\Senai.CATEAS21104172\Downloads\programa\toplanches\toplanches\obj\Debug\toplanches.exe
 C:\Users\Senai.CATEAS21104172\Downloads\programa\toplanches\toplanches\obj\Debug\toplanches.pdb
+C:\Users\Senai.CEPEAS21104010\Downloads\top-lanches-main\toplanches\toplanches\bin\Debug\toplanches.exe.config
+C:\Users\Senai.CEPEAS21104010\Downloads\top-lanches-main\toplanches\toplanches\bin\Debug\toplanches.exe
+C:\Users\Senai.CEPEAS21104010\Downloads\top-lanches-main\toplanches\toplanches\bin\Debug\toplanches.pdb
+C:\Users\Senai.CEPEAS21104010\Downloads\top-lanches-main\toplanches\toplanches\obj\Debug\toplanches.csproj.AssemblyReference.cache
+C:\Users\Senai.CEPEAS21104010\Downloads\top-lanches-main\toplanches\toplanches\obj\Debug\toplanches.csproj.SuggestedBindingRedirects.cache
+C:\Users\Senai.CEPEAS21104010\Downloads\top-lanches-main\toplanches\toplanches\obj\Debug\toplanches.Form1.resources
+C:\Users\Senai.CEPEAS21104010\Downloads\top-lanches-main\toplanches\toplanches\obj\Debug\toplanches.Properties.Resources.resources
+C:\Users\Senai.CEPEAS21104010\Downloads\top-lanches-main\toplanches\toplanches\obj\Debug\toplanches.csproj.GenerateResource.cache
+C:\Users\Senai.CEPEAS21104010\Downloads\top-lanches-main\toplanches\toplanches\obj\Debug\toplanches.csproj.CoreCompileInputs.cache
+C:\Users\Senai.CEPEAS21104010\Downloads\top-lanches-main\toplanches\toplanches\obj\Debug\toplanches.exe
+C:\Users\Senai.CEPEAS21104010\Downloads\top-lanches-main\toplanches\toplanches\obj\Debug\toplanches.pdb
